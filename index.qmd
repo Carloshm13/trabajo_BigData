@@ -1,0 +1,34 @@
+---
+title: Carlos Hueso              
+image: imagenes/portada.jpeg     
+about:
+  template: trestles        
+  image-width: 15em         
+  image-shape: rectangle    
+  links:
+    - icon: envelope
+      text: e-mail
+      url: "mailto:<carhue2@alumni.uv.es>"            
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/<tu-usuario-Linkedin>     
+    - icon: github
+      text: Github
+      href: https://github.com/Carloshm13         
+      
+
+code-tools: false
+---
+        
+Hola, soy Carlos Hueso.
+      
+Esta web sirve para presentar el trabajo final individual para la asignatura "Programación y manejo de datos en la era Del Big Data", optativa de GECO en la Facultad de Economía de la Universitat de València.
+
+La web de la asignatura está [aquí](https://perezp44.github.io/intro-ds-25-26-web/){target="_blank"} y los trabajos de mis compañeros de curso puedes verlos [aquí](https://perezp44.github.io/intro-ds-25-26-web/05-trabajos-estudiantes.html){target="_blank"}.
+
+
+Mi trabajo lleva por título : "Valencia CF: Análisis del Rendimiento Deportivo y la Descapitalización Económica (1995-2025)". 
+
+El objetivo es intentar hacer entender a los lectores la crisis que está sufriendo el Valencia CF en todos los ámbitos, analizar cómo está afectando en la parcela deportiva y hacer una crítica a las personas que  gestionan el club.
+
+El trabajo puede verse [aquí](my_trabajo_BigData.html).
